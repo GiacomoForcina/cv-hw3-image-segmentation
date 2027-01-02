@@ -1,0 +1,11 @@
+{
+  "python": "3.13.18",
+  "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "scikit-learn": "1.6.1",
+  "scikit-image": "0.25.2",
+  "opencv-python": "5.1.0",
+  "pandas": "2.2.3",
+  "joblib": "1.6.0"
+}

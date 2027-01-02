@@ -14,13 +14,13 @@ Exact versions are written to `results/environment.json` by `src/env_info.py`.
 
 | Software | Version |
 |---|---|
-| Python | X.Y.Z |
-| NumPy | X.Y.Z |
-| SciPy | X.Y.Z |
-| scikit-learn | X.Y.Z |
-| scikit-image | X.Y.Z |
-| OpenCV | X.Y.Z |
-| Hardware | e.g. Google Colab CPU |
+| Python | 3.13.18 |
+| NumPy | 2.4.6 |
+| SciPy | 1.16.3 |
+| scikit-learn | 1.6.1 |
+| scikit-image | 0.25.2 |
+| OpenCV | 5.1.0 |
+| Hardware | Google Colab, CPU runtime |
 
 ```bash
 python -m venv .venv
